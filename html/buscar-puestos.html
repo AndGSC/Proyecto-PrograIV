@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name = "author" content="Andrey SC">
+    <meta content="Proyecto I - Buscar Puestos" property="og:title"> <!--Title of content from other websites-->
+    <meta content="Búsqueda de puestos" property="og:description">
+    <meta property="og:type" content="website">
+</head>
+<body>
+    <main>
+        <h2>Buscar Puestos por Características</h2>
+        <form method="get">
+            <ul>
+                <li>
+                    <input type="checkbox" id="motores" >
+                    <label for="motores">Motores</label>
+
+                    <ul>
+                        <input type="checkbox" id="motores-mysql">
+                        <label for="motores-mysql">MySQL</label>
+
+                        <input type="checkbox" id="motores-oracle">
+                        <label for="motores-oracle">Oracle</label>
+                    </ul>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="ciberseguridad">
+                    <label for="ciberseguridad">Ciberseguridad</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="Lenguajes-Programacion">
+                </li>
+            </ul>
+
+            <button type="submit">Buscar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </main>
+
+
+</body>
+</html>
